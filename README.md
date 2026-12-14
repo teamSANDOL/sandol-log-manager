@@ -22,8 +22,8 @@ Loki 컨테이너 실행 UID가 실제로 쓰기 가능한지도 확인해야 �
 예를 들어 Loki가 `UID 10001`로 실행되는 환경이라면:
 
 ```bash
-mkdir -p /path/to/log-manager/loki
-chown -R 10001:10001 /path/to/log-manager/loki
+mkdir -p /path/to/log-manager/data
+chown -R 10001:10001 /path/to/log-manager/data
 chmod -R 755 /path/to/log-manager
 ```
 

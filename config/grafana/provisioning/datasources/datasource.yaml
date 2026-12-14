@@ -1,7 +1,6 @@
 apiVersion: 1
 
-# uid 를 뒤늦게 붙였다. 기존 볼륨에 uid 없는 같은 이름이 남아 있으면
-# 갱신이 실패하므로 지우고 다시 만든다.
+# uid 없이 만든 같은 이름의 기존 데이터소스가 있으면 갱신이 실패하므로 지우고 다시 만든다.
 deleteDatasources:
   - name: Loki
     orgId: 1
